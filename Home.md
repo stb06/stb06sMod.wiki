@@ -1,5 +1,6 @@
 # Welcome to the stb06's Mod wiki!
-**Wiki Links:** [**Home**](Home)
+**Wiki Links:**
+- [**Home**](Home)
 - [Items](Items)
 - [Weapons](Weapons)
 - [Tools](Tools)
