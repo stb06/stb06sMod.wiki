@@ -1,5 +1,5 @@
 # Welcome to the stb06's Mod wiki!
-### Mod Links: [Terraria forums thread](https://forums.terraria.org/index.php?threads/stb06s-mod.83277/) • [MediaFire mod download](http://www.mediafire.com/file/vq09ebo0jg1u159/stb06%2527s_Mod.zip/file) • [AdFly-MediaFire mod download](http://eunsetee.com/YITk)
+### Mod Links: [Terraria forums thread](https://forums.terraria.org/index.php?threads/stb06s-mod.83277/) • [MediaFire mod download](http://www.mediafire.com/file/vq09ebo0jg1u159/stb06%2527s_Mod.zip/file) • [AdFly to MediaFire mod download](http://eunsetee.com/YITk)
 ## Weapons
 ### Bunny Foot
 **A consumable auto-throw throwing item that pierces enemies.**
