@@ -1,4 +1,4 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyhead-png.229715/) ![](https://forums.terraria.org/index.php?attachments/bunnyshirt-png.229718/) ![](https://forums.terraria.org/index.php?attachments/bunnypants-png.229716/) Bunny Armor (Bunny Head, Bunny Shirt and Bunny Pants)
-**Bunny Pants give the player the ability to run faster and jump higher, but the Bunny Shirt and Bunny Head do nothing.**
+**Bunny Pants give the player the ability to run faster and jump higher.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnyhead-png.229726/) ![](https://forums.terraria.org/index.php?attachments/goldbunnyshirt-png.229729/) ![](https://forums.terraria.org/index.php?attachments/goldbunnypants-png.229727/) Gold Bunny Armor (Gold Bunny Head, Gold Bunny Shirt and Gold Bunny Pants)
-**Gold Bunny Pants give the player the ability to run faster, dash, jump higher, triple jump and take no fall damage, but the Gold Bunny Shirt and Gold Bunny Head do nothing.**
+**Gold Bunny Pants give the player the ability to run faster, dash, jump higher, triple jump and take no fall damage.**
