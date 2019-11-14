@@ -14,11 +14,11 @@
 ### Gold Bunny Sword
 **The gold version of the Bunny Sword, but does more damage.**
 ### Gold Bunny Bow
-**The gold version of the Bunny Bow, but does more damage and shoots Gold Bunnies that home onto enemies out of nothing.**
+**The gold version of the Bunny Bow, but does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
 ### Gold Bunny Gun
-**The gold version of the Bunny Gun, but does more damage and shoots Explosive Bunnies out of nothing.**
+**The gold version of the Bunny Gun, but does more damage and shoots Explosive Bunnies using nothing.**
 ### Gold Portable Bunny Cannon
-**The gold version of the Portable Bunny Cannon, but does more damage and shoots Explosive Bunnies out of nothing.**
+**The gold version of the Portable Bunny Cannon, but does more damage and shoots Explosive Bunnies using nothing.**
 ## Tools
 ### Bunny Pickaxe
 **A pickaxe that swings slowly, but can breaks some blocks in a few swings.**
