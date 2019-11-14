@@ -1,5 +1,5 @@
 # Welcome to the stb06's Mod wiki!
-### Wiki Links: [Terraria Forums Thread](https://forums.terraria.org/index.php?threads/stb06s-mod.83277/) · [Mod Download](http://eunsetee.com/YITk)
+### Mod Links: [Terraria forums thread](https://forums.terraria.org/index.php?threads/stb06s-mod.83277/) · [Mod download](http://eunsetee.com/YITk)
 ## Weapons
 ### Bunny Foot
 **A consumable auto-throw throwing item that pierces enemies.**
