@@ -9,10 +9,10 @@
 ### ![](https://forums.terraria.org/index.php?attachments/portablebunnycannon-png.229732/) Portable Bunny Cannon
 **An auto-shoot portable version of the Bunny Cannon that shoots snail speed, but uses mana to shoot Explosive Bunnies.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnysword-png.229730/) Gold Bunny Sword
-**The gold version of the Bunny Sword, but does more damage.**
+**The gold version of the Bunny Sword which does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybow-png.229722/) Gold Bunny Bow
-**The gold version of the Bunny Bow, but does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
+**The gold version of the Bunny Bow which does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnygun-png.229725/) Gold Bunny Gun
-**The gold version of the Bunny Gun, but does more damage and shoots Explosive Bunnies using nothing.**
+**The gold version of the Bunny Gun which does more damage and shoots Explosive Bunnies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldportablebunnycannon-png.229731/) Gold Portable Bunny Cannon
-**The gold version of the Portable Bunny Cannon, but does more damage and shoots Explosive Bunnies using nothing.**
+**The gold version of the Portable Bunny Cannon which does more damage and shoots Explosive Bunnies using nothing.**
