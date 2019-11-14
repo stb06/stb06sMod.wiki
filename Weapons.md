@@ -1,5 +1,5 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyfoot-png.229713/) Bunny Foot
-**A consumable auto-throw throwing weapon which pierces enemies.**
+**An auto-throw weapon which pierces enemies.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnysword-png.229719/) Bunny Sword
 **An auto-swing melee weapon which is insanely fast.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnybow-png.229711/) Bunny Bow
