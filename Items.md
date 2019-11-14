@@ -1,3 +1,4 @@
-- [Armor](Armor)
-- [Tools](Tools)
 - [Weapons](Weapons)
+- [Tools](Tools)
+- [Armor](Armor)
+- [Accessories](Accessories)
