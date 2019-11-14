@@ -11,7 +11,7 @@
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnysword-png.229730/) Gold Bunny Sword
 **The gold version of the [Bunny Sword](#-bunny-sword) which does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybow-png.229722/) Gold Bunny Bow
-**The gold version of the Bunny Bow which does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
+**The gold version of the [Bunny Bow](#-bunny-bow) which does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnygun-png.229725/) Gold Bunny Gun
 **The gold version of the Bunny Gun which does more damage and shoots Explosive Bunnies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldportablebunnycannon-png.229731/) Gold Portable Bunny Cannon
