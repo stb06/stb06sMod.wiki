@@ -9,6 +9,7 @@ ___
 - [Materials](Materials)
 - [Buff Items](Buff-Items)
 - [Buffs](Buffs)
+___
 - [MediaFire download](http://www.mediafire.com/file/vq09ebo0jg1u159/stb06%2527s_Mod.zip/file)
 - [stb06's Mod on Terraria Forums](https://forums.terraria.org/index.php?threads/stb06s-mod.83277/)
 ___
