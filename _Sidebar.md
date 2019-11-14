@@ -10,3 +10,6 @@ ___
 - [Buff Items](Buff-Items)
 - [Buffs](Buffs)
 ___
+- [Forum thread](https://forums.terraria.org/index.php?threads/stb06s-mod.83277/)
+- [MediaFire download](http://www.mediafire.com/file/vq09ebo0jg1u159/stb06%2527s_Mod.zip/file)
+___
