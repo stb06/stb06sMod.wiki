@@ -1,2 +1,2 @@
 ### ![](https://forums.terraria.org/index.php?attachments/cookedbunnymeat-png.229720/) Cooked Bunny Meat
-**A buff item that is not consumable which gives the player the [Bunny!](Buffs#-bunny!-buff) buff which gives the player ability to run fast and jump high.**
+**A buff item that is not consumable which gives the player the [Bunny!](Buffs#-bunny) buff which gives the player ability to run fast and jump high.**
