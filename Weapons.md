@@ -1,13 +1,13 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyfoot-png.229713/) Bunny Foot
-**A consumable auto-throw throwing item that pierces enemies.**
+**A consumable auto-throw throwing weapon which pierces enemies.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnysword-png.229719/) Bunny Sword
-**An auto-swing melee weapon that is insanely fast.**
+**An auto-swing melee weapon which is insanely fast.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnybow-png.229711/) Bunny Bow
-**An auto-shoot ranged weapon that shoots arrows insanely fast.**
+**An auto-shoot ranged weapon which rapidly shoots arrows.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnygun-png.229714/) Bunny Gun
-**An auto-shoot ranged weapon that uses mana to shoot Explosive Bunnies.**
+**An auto-shoot ranged weapon which uses mana to rapidly shoot Explosive Bunnies.**
 ### ![](https://forums.terraria.org/index.php?attachments/portablebunnycannon-png.229732/) Portable Bunny Cannon
-**An auto-shoot portable version of the Bunny Cannon that shoots snail speed, but uses mana to shoot Explosive Bunnies.**
+**An auto-shoot portable version of the Bunny Cannon which shoots snail speed, but uses mana to shoot Explosive Bunnies.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnysword-png.229730/) Gold Bunny Sword
 **The gold version of the [Bunny Sword](#-bunny-sword) which does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybow-png.229722/) Gold Bunny Bow
