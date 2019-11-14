@@ -3,3 +3,4 @@
 - [Armor](Armor)
 - [Accessories](Accessories)
 - [Buff Items](Buff-Items)
+- [Buffs](Buffs)
