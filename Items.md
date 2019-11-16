@@ -2,5 +2,5 @@
 - [Tools](Tools)
 - [Armor](Armor)
 - [Accessories](Accessories)
-- [Buff Items](Buff-Items)
 - [Materials](Materials)
+- [Buff Items](Buff-Items)
