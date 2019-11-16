@@ -1,4 +1,4 @@
-# Welcome to the![](https://forums.terraria.org/index.php?attachments/stb06s-mod-logo-png.229267/) wiki!
+# Welcome to the![](https://forums.terraria.org/index.php?attachments/stb06s-mod-logo-png.229267/) Wiki!
 **This wiki is for the Terraria mod stb06's Mod.**
 
 You can navigate through the pages through the links in one of the sidebars on the right.
