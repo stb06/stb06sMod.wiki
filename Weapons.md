@@ -8,6 +8,8 @@
 **An auto-shoot ranged weapon which uses mana to rapidly shoot Explosive Bunnies.**
 ### ![](https://forums.terraria.org/index.php?attachments/portablebunnycannon-png.229732/) Portable Bunny Cannon
 **An auto-shoot portable version of the Bunny Cannon which shoots snail speed, but uses mana to shoot Explosive Bunnies.**
+### ![](https://forums.terraria.org/index.php?attachments/bunnygrenade-png.230170/&hash=d1472a2e5721a818919bfc58d8b7c81a) Bunny Grenade
+**A grenade that explodes making five other Bunny Grenades after five seconds.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnysword-png.229730/) Gold Bunny Sword
 **The gold version of the [Bunny Sword](#-bunny-sword) which does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybow-png.229722/) Gold Bunny Bow
@@ -16,3 +18,5 @@
 **The gold version of the [Bunny Gun](#-bunny-gun) which does more damage and shoots Explosive Bunnies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldportablebunnycannon-png.229731/) Gold Portable Bunny Cannon
 **The gold version of the [Portable Bunny Cannon](#-portable-bunny-cannon) which does more damage and shoots Explosive Bunnies using nothing.**
+### ![](https://forums.terraria.org/index.php?attachments/goldbunnygrenade-png.230171/&hash=d1472a2e5721a818919bfc58d8b7c81a) Gold Bunny Grenade
+**The gold version of the [Bunny Grenade](#-bunny-grenade.)**
