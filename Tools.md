@@ -1,7 +1,7 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnypickaxe-png.229717/) Bunny Pickaxe
-**A pickaxe which moves slowly, but can breaks some tiles in a few hits.**
+**A pickaxe that moves slowly, but can breaks some tiles in a few hits.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyaxe-png.229710/) Bunny Axe
-**An axe which moves slowly, but chops trees in a few hits.**
+**An axe that moves slowly, but chops trees in a few hits.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnybomb-png.230168/&hash=d1472a2e5721a818919bfc58d8b7c81a) Bunny Bomb
 **A bomb that explodes splitting into five other Bunny Bombs after five seconds.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnypickaxe-png.229728/) Gold Bunny Pickaxe
