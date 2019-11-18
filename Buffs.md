@@ -1,2 +1,2 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnybuff-png.229892/) Bunny!
-**A ten second long buff you get when using [Cooked Bunny Meat](Buff-Items#-cooked-bunny-meat) with a cooldown of sixty seconds.**
+**A ten second buff you get when using [Cooked Bunny Meat](Buff-Items#-cooked-bunny-meat) which gives the player the ability to run fast and jump high with a cooldown of sixty seconds.**
