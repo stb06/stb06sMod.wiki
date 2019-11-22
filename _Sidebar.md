@@ -9,7 +9,7 @@ ___
 - [Materials](Materials)
 - [Buff Items](Buff-Items)
 - [Buffs](Buffs)
-- [Boss Summon Items](Boss-Bummon-Items)
+- [Boss Summon Items](Boss-Summon-Items)
 - [Bosses](Bosses)
 ___
 - [MediaFire download](http://www.mediafire.com/file/vq09ebo0jg1u159/stb06%2527s_Mod.zip/file)
