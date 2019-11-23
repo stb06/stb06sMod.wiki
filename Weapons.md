@@ -30,3 +30,13 @@
 **The gold version of the [Portable Bunny Cannon](#-portable-bunny-cannon) which does more damage and shoots Explosive Bunnies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnygrenade-png.230171/&hash=d1472a2e5721a818919bfc58d8b7c81a) Gold Bunny Grenade
 **The gold version of the [Bunny Grenade](#-bunny-grenade) which does more damage and can be thrown much further.**
+### ![](https://forums.terraria.org/index.php?attachments/goldbunnypistol-png.230324/) Gold Bunny Pistol
+**The gold version of the [Bunny Pistol](#-bunny-pistol) which is auto-shoot, shoots faster and does more damage.**
+### ![](https://forums.terraria.org/index.php?attachments/goldbunnyrang-png.230326/) Gold Bunnyrang
+**The gold version of the [Bunnyrang](#-bunnyrang) which is auto-throw and does more damage.**
+### ![](https://forums.terraria.org/index.php?attachments/goldbunnybook-png.230328/) Gold Bunny Book
+**The gold version of the [Bunny Book](#-gunny-book) which shoots Bunnies a little further and does more damage.**
+### ![](https://forums.terraria.org/index.php?attachments/goldbunnyshotgun-png.230332/) Gold Bunny Shotgun
+**The gold version of the [Bunny Shotgun](#-bunny-shotgun) which shoots faster, shoots five Bunnies at the same time and does more damage.**
+### ![](https://forums.terraria.org/index.php?attachments/goldbunnyyoyo-png.230334/) Gold Bunny Yoyo
+**The gold version of the [Bunny Yoyo](#-bunny-yoyo) which if thrown does not come back to you automatically after a short time, can be thrown further, does not come back to you automatically after hitting six enemies and does more damage.**
