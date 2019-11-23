@@ -9,6 +9,7 @@ ___
 - [Materials](Materials)
 - [Buff Items](Buff-Items)
 - [Buffs](Buffs)
+- [NPCs](NPCs)
 - [Boss Summon Items](Boss-Summon-Items)
 - [Bosses](Bosses)
 ___
