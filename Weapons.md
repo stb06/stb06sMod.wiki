@@ -19,7 +19,7 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyshotgun-png.230331/) Bunny Shotgun
 **A shotgun which shoots three Bunnies at the same time out of nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyyoyo-png.230333/) Bunny Yoyo
-**A yoyo**
+**A yoyo.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnysword-png.229730/) Gold Bunny Sword
 **The gold version of the [Bunny Sword](#-bunny-sword) which does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybow-png.229722/) Gold Bunny Bow
@@ -35,7 +35,7 @@
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnyrang-png.230326/) Gold Bunnyrang
 **The gold version of the [Bunnyrang](#-bunnyrang) which is auto-throw and does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybook-png.230328/) Gold Bunny Book
-**The gold version of the [Bunny Book](#-gunny-book) which shoots Bunnies a little further and does more damage.**
+**The gold version of the [Bunny Book](#-bunny-book) which shoots Bunnies a little further and does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnyshotgun-png.230332/) Gold Bunny Shotgun
 **The gold version of the [Bunny Shotgun](#-bunny-shotgun) which shoots faster, shoots five Bunnies at the same time and does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnyyoyo-png.230334/) Gold Bunny Yoyo
