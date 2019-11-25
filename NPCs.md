@@ -1,1 +1,2 @@
-* [**Bosses**](Bosses)
+- [**Enemies**](Enemies)
+- [**Bosses**](Bosses)
