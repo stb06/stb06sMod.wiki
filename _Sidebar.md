@@ -11,6 +11,7 @@ ___
 - [Boss Summon Items](Boss-Summon-Items)
 - [Buffs](Buffs)
 - [NPCs](NPCs)
+- [Enemies](Enemies)
 - [Bosses](Bosses)
 ___
 - [MediaFire download](http://www.mediafire.com/file/vq09ebo0jg1u159/stb06%2527s_Mod.zip/file)
