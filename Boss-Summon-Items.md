@@ -5,4 +5,4 @@
 ### ![](https://forums.terraria.org/index.php?attachments/vilebunnyeye-png.230442/) Vile Bunny Eye
 **Summons the [Eye of the Bunnies](Bosses#-eye-of-the-bunnies).**
 ### ![](https://forums.terraria.org/index.php?attachments/rottenbunnyeye-png.230443/) Rotten Bunny Eye
-**Summons the [Eater of Bunnies](Bosses#-eater-of-bunnies).**
+**Summons the [Killer of Bunnies](Bosses#-killer-of-bunnies).**
