@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/ZOp8gNA.png)
 ___
-* [**Home**](Home)
+- [**Home**](Home)
 - [Items](Items)
 - [Weapons](Weapons)
 - [Tools](Tools)
