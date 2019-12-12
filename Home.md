@@ -1,4 +1,4 @@
-# Welcome to the stb06's Mod Wiki!
+# Welcome to the stb06's Mod wiki!
 **This wiki is for the Terraria mod stb06's Mod.**
 
 You can navigate through the pages through the links in one of the sidebars on the right.
