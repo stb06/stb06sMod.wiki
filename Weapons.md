@@ -29,7 +29,7 @@
 ### ![](https://forums.terraria.org/index.php?attachments/goldportablebunnycannon-png.229731/) Gold Portable Bunny Cannon
 **The gold version of the [Portable Bunny Cannon](#-portable-bunny-cannon) which does more damage and shoots Explosive Bunnies using nothing.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnygrenade-png.230171/&hash=d1472a2e5721a818919bfc58d8b7c81a) Gold Bunny Grenade
-**The gold version of the [Bunny Grenade](#-bunny-grenade) which does more damage and can be thrown much further.**
+**The gold version of the [Bunny Grenade](#-bunny-grenade) which does more damage and can be thrown much farther.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnypistol-png.230324/) Gold Bunny Pistol
 **The gold version of the [Bunny Pistol](#-bunny-pistol) which is auto-shoot, shoots faster and does more damage.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnyrang-png.230326/) Gold Bunnyrang
