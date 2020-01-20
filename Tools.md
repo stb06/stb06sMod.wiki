@@ -13,4 +13,4 @@
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnyaxe-png.230183/) Gold Bunny Axe
 **The gold version of the [Bunny Axe](#-bunny-axe) which chops trees in one hit and moves insanely fast.**
 ### ![](https://forums.terraria.org/index.php?attachments/goldbunnybomb-png.230169/&hash=d1472a2e5721a818919bfc58d8b7c81a) Gold Bunny Bomb
-**The gold version of the [Bunny Bomb](#-bunny-bomb) which destroys many more tiles and can be thrown much farther.**
+**The gold version of the [Bunny Bomb](#-bunny-bomb) which destroys a few more tiles and can be thrown much farther.**
