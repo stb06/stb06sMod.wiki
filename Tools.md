@@ -1,5 +1,5 @@
 ### ![](https://forums.terraria.org/index.php?attachments/bunnypickaxe-png.229717/) Bunny Pickaxe
-**A pickaxe that moves slowly, but can breaks some tiles in a few hits.**
+**A pickaxe that moves slowly, but can break some tiles in a few hits.**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnydrill-png.230329/) Bunny Drill
 **The drill version of the [Bunny Pickaxe](#-bunny-pickaxe).**
 ### ![](https://forums.terraria.org/index.php?attachments/bunnyaxe-png.230182/) Bunny Axe
