@@ -1,2 +1,2 @@
-### ![](https://forums.terraria.org/index.php?attachments/cookedbunnymeat-png.229720/) Cooked Bunny Meat
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863882427805204491/CookedBunnyMeat.png) Cooked Bunny Meat
 **Crafted with [Raw Bunny Meat](Materials#-raw-bunny-meat) and gives the player the [Bunny! buff](Buffs#-bunny).**
