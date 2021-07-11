@@ -20,13 +20,13 @@
 **A shotgun which shoots three Bunnies at the same time out of nothing.**
 ### ![](https://cdn.discordapp.com/attachments/495719714312552468/863879217359355904/BunnyYoyo.png) Bunny Yoyo
 **A yoyo.**
-### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874363702247464/GoldBunnySword.png) Gold Bunny Sword
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863879976309751808/GoldBunnySword.png) Gold Bunny Sword
 **The gold version of the [Bunny Sword](#-bunny-sword) which does more damage.**
-### ![](https://cdn.discordapp.com/attachments/495719714312552468/863876394790420480/GoldBunnyBow.png) Gold Bunny Bow
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863879978578608128/GoldBunnyBow.png) Gold Bunny Bow
 **The gold version of the [Bunny Bow](#-bunny-bow) which does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
-### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874358552428594/GoldBunnyRifle.png) Gold Bunny Rifle
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863880010783260722/GoldBunnyRifle.png) Gold Bunny Rifle
 **The gold version of the [Bunny Rifle](#-bunny-rifle) which does more damage and shoots Explosive Bunnies using nothing.**
-### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874369994489866/GoldPortableBunnyCannon.png) Gold Portable Bunny Cannon
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863880048435527680/GoldPortableBunnyCannon.png) Gold Portable Bunny Cannon
 **The gold version of the [Portable Bunny Cannon](#-portable-bunny-cannon) which does more damage and shoots Explosive Bunnies using nothing.**
 ### ![](https://cdn.discordapp.com/attachments/495719714312552468/863878115164028958/GoldBunnyGrenade.png) Gold Bunny Grenade
 **The gold version of the [Bunny Grenade](#-bunny-grenade) which does more damage and can be thrown much farther.**
