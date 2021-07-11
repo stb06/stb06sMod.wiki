@@ -1,4 +1,4 @@
-### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874310627131402/BunnyFoot.png) Bunny Foot
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863877691367227442/BunnyFoot.png) Bunny Foot
 **A consumable auto-throw weapon which pierces enemies.**
 ### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874318739701850/BunnySword.png) Bunny Sword
 **An auto-swing melee weapon which is insanely fast.**
