@@ -1,42 +1,42 @@
-### ![](https://forums.terraria.org/index.php?attachments/bunnyfoot-png.229713/) Bunny Foot
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874310627131402/BunnyFoot.png) Bunny Foot
 **A consumable auto-throw weapon which pierces enemies.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnysword-png.229719/) Bunny Sword
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874318739701850/BunnySword.png) Bunny Sword
 **An auto-swing melee weapon which is insanely fast.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnybow-png.229711/) Bunny Bow
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874309822611466/BunnyBow.png) Bunny Bow
 **An auto-shoot ranged weapon which rapidly shoots arrows.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnyrifle-png.230341/) Bunny Rifle
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874316013666324/BunnyRifle.png) Bunny Rifle
 **An auto-shoot ranged weapon which uses mana to rapidly shoot Explosive Bunnies.**
-### ![](https://forums.terraria.org/index.php?attachments/portablebunnycannon-png.229732/) Portable Bunny Cannon
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874374310035486/PortableBunnyCannon.png) Portable Bunny Cannon
 **An auto-shoot portable version of the Bunny Cannon which shoots snail speed, but uses mana to shoot Explosive Bunnies.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnygrenade-png.230170/&hash=d1472a2e5721a818919bfc58d8b7c81a) Bunny Grenade
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874311801405470/BunnyGrenade.png) Bunny Grenade
 **A grenade that explodes splitting into five other Bunny Grenades after five seconds.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnypistol-png.230323/) Bunny Pistol
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874313295757373/BunnyPistol.png) Bunny Pistol
 **A pistol which shoots Bunnies out of nothing.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnyrang-png.230325/) Bunnyrang
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874314579214386/Bunnyrang.png) Bunnyrang
 **A boomerang.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnybook-png.230327/) Bunny Book
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874308621991936/BunnyBook.png) Bunny Book
 **A magic weapon which on use places Explosive Bunnies on the ground.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnyshotgun-png.230331/) Bunny Shotgun
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874317438812160/BunnyShotgun.png) Bunny Shotgun
 **A shotgun which shoots three Bunnies at the same time out of nothing.**
-### ![](https://forums.terraria.org/index.php?attachments/bunnyyoyo-png.230333/) Bunny Yoyo
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863875560936833044/BunnyYoyo.png) Bunny Yoyo
 **A yoyo.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnysword-png.229730/) Gold Bunny Sword
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874363702247464/GoldBunnySword.png) Gold Bunny Sword
 **The gold version of the [Bunny Sword](#-bunny-sword) which does more damage.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnybow-png.229722/) Gold Bunny Bow
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863876394790420480/GoldBunnyBow.png) Gold Bunny Bow
 **The gold version of the [Bunny Bow](#-bunny-bow) which does more damage and shoots Gold Bunnies that home onto enemies using nothing.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnyrifle-png.230342/) Gold Bunny Rifle
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874358552428594/GoldBunnyRifle.png) Gold Bunny Rifle
 **The gold version of the [Bunny Rifle](#-bunny-rifle) which does more damage and shoots Explosive Bunnies using nothing.**
-### ![](https://forums.terraria.org/index.php?attachments/goldportablebunnycannon-png.229731/) Gold Portable Bunny Cannon
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874369994489866/GoldPortableBunnyCannon.png) Gold Portable Bunny Cannon
 **The gold version of the [Portable Bunny Cannon](#-portable-bunny-cannon) which does more damage and shoots Explosive Bunnies using nothing.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnygrenade-png.230171/&hash=d1472a2e5721a818919bfc58d8b7c81a) Gold Bunny Grenade
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863876425014181898/GoldBunnyGrenade.png) Gold Bunny Grenade
 **The gold version of the [Bunny Grenade](#-bunny-grenade) which does more damage and can be thrown much farther.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnypistol-png.230324/) Gold Bunny Pistol
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863876448300564500/GoldBunnyPistol.png) Gold Bunny Pistol
 **The gold version of the [Bunny Pistol](#-bunny-pistol) which is auto-shoot, shoots faster and does more damage.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnyrang-png.230326/) Gold Bunnyrang
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874347410915349/GoldBunnyrang.png) Gold Bunnyrang
 **The gold version of the [Bunnyrang](#-bunnyrang) which is auto-throw and does more damage.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnybook-png.230328/) Gold Bunny Book
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863876531675070474/GoldBunnyBook.png) Gold Bunny Book
 **The gold version of the [Bunny Book](#-bunny-book) which shoots Bunnies a little further and does more damage.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnyshotgun-png.230332/) Gold Bunny Shotgun
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874361807339520/GoldBunnyShotgun.png) Gold Bunny Shotgun
 **The gold version of the [Bunny Shotgun](#-bunny-shotgun) which shoots faster, shoots five Bunnies at the same time and does more damage.**
-### ![](https://forums.terraria.org/index.php?attachments/goldbunnyyoyo-png.230334/) Gold Bunny Yoyo
+### ![](https://cdn.discordapp.com/attachments/495719714312552468/863874365656924200/GoldBunnyYoyo.png) Gold Bunny Yoyo
 **The gold version of the [Bunny Yoyo](#-bunny-yoyo) which if thrown does not come back to you automatically after a short time, can be thrown further, does not come back to you automatically after hitting six enemies and does more damage.**
